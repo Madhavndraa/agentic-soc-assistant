@@ -149,8 +149,7 @@ curl -X POST http://127.0.0.1:8000/api/v1/chat \
 ---
 
 ## 11. Working Demonstration
-- **Video Walkthrough**: [Insert Link to Demo Video Here] *(Add your unlisted YouTube/Loom link before submitting)*
-- **Local Interactive UI**: Run `docker-compose up --build` and navigate to `http://localhost:8501`. The Streamlit application provides a fully functional demonstration of the chat interface, MITRE badges, data tables, and CSV/JSON export tools.
+**Local Interactive UI**: Run `docker-compose up --build` and navigate to `http://localhost:8501`. The Streamlit application provides a fully functional demonstration of the chat interface, MITRE badges, data tables, and CSV/JSON export tools.
 
 ---
 
